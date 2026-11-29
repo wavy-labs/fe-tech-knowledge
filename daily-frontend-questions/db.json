@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T07:37:27+00:00",
+  "updated_at": "2026-11-29T07:14:58+00:00",
   "items": [
     {
       "date": "seed",
@@ -2881,6 +2881,15 @@
       "track": "Frontend",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-11-28.md"
+    },
+    {
+      "date": "2026-11-29",
+      "question": "HTTP/3에서 QUIC 프로토콜이 TCP 기반 연결의 한계를 극복하는 원리는 무엇인가요?",
+      "normalized_question": "http3에서quic프로토콜이tcp기반연결의한계를극복하는원리는무엇인가요",
+      "category": "HTTP",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-11-29.md"
     }
   ]
 }
