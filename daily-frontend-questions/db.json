@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T15:51:18+00:00",
+  "updated_at": "2026-12-02T21:34:48+00:00",
   "items": [
     {
       "date": "seed",
@@ -2908,6 +2908,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-02.md"
+    },
+    {
+      "date": "2026-12-03",
+      "question": "JavaScript에서 커스텀 이벤트 객체를 생성하고 디스패치하는 원리는 무엇인가요?",
+      "normalized_question": "javascript에서커스텀이벤트객체를생성하고디스패치하는원리는무엇인가요",
+      "category": "JavaScript",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-03.md"
     }
   ]
 }
