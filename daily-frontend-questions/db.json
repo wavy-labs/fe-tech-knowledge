@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:34:48+00:00",
+  "updated_at": "2026-12-04T00:55:07+00:00",
   "items": [
     {
       "date": "seed",
@@ -2917,6 +2917,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-03.md"
+    },
+    {
+      "date": "2026-12-04",
+      "question": "브라우저에서 리소스 사전 로딩을 위한 link 태그의 prefetch와 preload의 차이점은 무엇인가요?",
+      "normalized_question": "브라우저에서리소스사전로딩을위한link태그의prefetch와preload의차이점은무엇인가요",
+      "category": "Network",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-04.md"
     }
   ]
 }
