@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T00:55:07+00:00",
+  "updated_at": "2026-12-05T07:35:16+00:00",
   "items": [
     {
       "date": "seed",
@@ -2926,6 +2926,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-04.md"
+    },
+    {
+      "date": "2026-12-05",
+      "question": "브라우저에서 Intersection Observer API가 뷰포트 교차를 감지하는 원리는 무엇인가요?",
+      "normalized_question": "브라우저에서intersectionobserverapi가뷰포트교차를감지하는원리는무엇인가요",
+      "category": "Browser Architecture",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-05.md"
     }
   ]
 }
