@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T07:35:16+00:00",
+  "updated_at": "2026-12-06T07:12:59+00:00",
   "items": [
     {
       "date": "seed",
@@ -2935,6 +2935,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-05.md"
+    },
+    {
+      "date": "2026-12-06",
+      "question": "JavaScript에서 가비지 컬렉터의 동작 원리와 주요 알고리즘은 무엇인가요?",
+      "normalized_question": "javascript에서가비지컬렉터의동작원리와주요알고리즘은무엇인가요",
+      "category": "JavaScript",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-06.md"
     }
   ]
 }
