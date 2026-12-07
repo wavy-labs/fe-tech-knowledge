@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T07:12:59+00:00",
+  "updated_at": "2026-12-07T07:51:30+00:00",
   "items": [
     {
       "date": "seed",
@@ -2944,6 +2944,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-06.md"
+    },
+    {
+      "date": "2026-12-07",
+      "question": "JavaScript에서 디자인 패턴 중 싱글톤 패턴을 구현하는 방법은 무엇인가요?",
+      "normalized_question": "javascript에서디자인패턴중싱글톤패턴을구현하는방법은무엇인가요",
+      "category": "Design Pattern",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-07.md"
     }
   ]
 }
