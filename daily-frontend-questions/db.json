@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T07:51:30+00:00",
+  "updated_at": "2026-12-08T10:51:26+00:00",
   "items": [
     {
       "date": "seed",
@@ -2953,6 +2953,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-07.md"
+    },
+    {
+      "date": "2026-12-08",
+      "question": "HTTP/2에서 서버 푸시 기능이 실제 웹 성능 최적화에서 제한적으로 사용되는 이유는 무엇인가요?",
+      "normalized_question": "http2에서서버푸시기능이실제웹성능최적화에서제한적으로사용되는이유는무엇인가요",
+      "category": "HTTP",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-08.md"
     }
   ]
 }
