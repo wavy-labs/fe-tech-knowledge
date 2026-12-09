@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T10:51:26+00:00",
+  "updated_at": "2026-12-09T11:03:04+00:00",
   "items": [
     {
       "date": "seed",
@@ -2962,6 +2962,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-08.md"
+    },
+    {
+      "date": "2026-12-09",
+      "question": "CSS에서 가상 요소가 DOM 트리에 포함되지 않는 이유는 무엇인가요?",
+      "normalized_question": "css에서가상요소가dom트리에포함되지않는이유는무엇인가요",
+      "category": "CSS",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-09.md"
     }
   ]
 }
