@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T11:03:04+00:00",
+  "updated_at": "2026-12-10T14:14:43+00:00",
   "items": [
     {
       "date": "seed",
@@ -2971,6 +2971,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-09.md"
+    },
+    {
+      "date": "2026-12-10",
+      "question": "JavaScript에서 WeakMap이 가비지 컬렉션에 협력하는 원리는 무엇인가요?",
+      "normalized_question": "javascript에서weakmap이가비지컬렉션에협력하는원리는무엇인가요",
+      "category": "JavaScript",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-10.md"
     }
   ]
 }
