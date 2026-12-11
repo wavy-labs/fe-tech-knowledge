@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T14:14:43+00:00",
+  "updated_at": "2026-12-11T14:56:24+00:00",
   "items": [
     {
       "date": "seed",
@@ -2980,6 +2980,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-10.md"
+    },
+    {
+      "date": "2026-12-11",
+      "question": "JavaScript에서 Object.freeze가 깊은 동결을 지원하지 않는 이유는 무엇인가요?",
+      "normalized_question": "javascript에서objectfreeze가깊은동결을지원하지않는이유는무엇인가요",
+      "category": "JavaScript",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-11.md"
     }
   ]
 }
