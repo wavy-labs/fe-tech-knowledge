@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T14:40:15+00:00",
+  "updated_at": "2026-12-13T13:10:09+00:00",
   "items": [
     {
       "date": "seed",
@@ -2998,6 +2998,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-12.md"
+    },
+    {
+      "date": "2026-12-13",
+      "question": "Vite가 개발 환경에서 ESBuild를 활용해 압도적인 속도를 내는 원리는 무엇인가요?",
+      "normalized_question": "vite가개발환경에서esbuild를활용해압도적인속도를내는원리는무엇인가요",
+      "category": "Build & Module",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-13.md"
     }
   ]
 }
