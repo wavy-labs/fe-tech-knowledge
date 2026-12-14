@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:10:09+00:00",
+  "updated_at": "2026-12-14T13:58:02+00:00",
   "items": [
     {
       "date": "seed",
@@ -3007,6 +3007,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-13.md"
+    },
+    {
+      "date": "2026-12-14",
+      "question": "JavaScript에서 렉시컬 스코프와 클로저가 메모리에 유지되는 원리는 무엇인가요?",
+      "normalized_question": "javascript에서렉시컬스코프와클로저가메모리에유지되는원리는무엇인가요",
+      "category": "JavaScript",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-14.md"
     }
   ]
 }
