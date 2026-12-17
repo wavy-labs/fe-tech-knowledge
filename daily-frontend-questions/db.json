@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T11:45:25+00:00",
+  "updated_at": "2026-12-17T05:39:15+00:00",
   "items": [
     {
       "date": "seed",
@@ -3034,6 +3034,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-16.md"
+    },
+    {
+      "date": "2026-12-17",
+      "question": "브라우저에서 DNS 프리페치(Prefetch)의 동작 원리는 무엇인가요?",
+      "normalized_question": "브라우저에서dns프리페치prefetch의동작원리는무엇인가요",
+      "category": "Browser Architecture",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-17.md"
     }
   ]
 }
