@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:39:15+00:00",
+  "updated_at": "2026-12-18T05:05:48+00:00",
   "items": [
     {
       "date": "seed",
@@ -3043,6 +3043,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-17.md"
+    },
+    {
+      "date": "2026-12-18",
+      "question": "React에서 useTransition 훅이 비동기 상태 변경을 비차단(non-blocking)으로 처리하는 원리는 무엇인가요?",
+      "normalized_question": "react에서usetransition훅이비동기상태변경을비차단nonblocking으로처리하는원리는무엇인가요",
+      "category": "React",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-18.md"
     }
   ]
 }
