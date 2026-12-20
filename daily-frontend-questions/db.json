@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:59:06+00:00",
+  "updated_at": "2026-12-20T04:50:16+00:00",
   "items": [
     {
       "date": "seed",
@@ -3061,6 +3061,15 @@
       "track": "Frontend",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-19.md"
+    },
+    {
+      "date": "2026-12-20",
+      "question": "JavaScript에서 비동기 작업 취소를 위한 AbortController의 동작 원리는 무엇인가요?",
+      "normalized_question": "javascript에서비동기작업취소를위한abortcontroller의동작원리는무엇인가요",
+      "category": "Async",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-20.md"
     }
   ]
 }
