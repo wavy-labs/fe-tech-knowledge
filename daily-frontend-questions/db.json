@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:50:16+00:00",
+  "updated_at": "2026-12-21T05:18:48+00:00",
   "items": [
     {
       "date": "seed",
@@ -3070,6 +3070,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-20.md"
+    },
+    {
+      "date": "2026-12-21",
+      "question": "React에서 Error Boundary가 자식 컴포넌트의 렌더링 에러를 포착하는 원리는 무엇인가요?",
+      "normalized_question": "react에서errorboundary가자식컴포넌트의렌더링에러를포착하는원리는무엇인가요",
+      "category": "React",
+      "track": "Frontend",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-21.md"
     }
   ]
 }
