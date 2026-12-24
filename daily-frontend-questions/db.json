@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T05:52:05+00:00",
+  "updated_at": "2026-12-24T05:53:33+00:00",
   "items": [
     {
       "date": "seed",
@@ -3097,6 +3097,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-23.md"
+    },
+    {
+      "date": "2026-12-24",
+      "question": "React에서 useId 훅이 서버와 클라이언트 간에 고유하고 일치하는 ID를 생성하는 원리는 무엇인가요?",
+      "normalized_question": "react에서useid훅이서버와클라이언트간에고유하고일치하는id를생성하는원리는무엇인가요",
+      "category": "React",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-24.md"
     }
   ]
 }
