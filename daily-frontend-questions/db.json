@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T05:53:33+00:00",
+  "updated_at": "2026-12-25T05:45:47+00:00",
   "items": [
     {
       "date": "seed",
@@ -3106,6 +3106,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-24.md"
+    },
+    {
+      "date": "2026-12-25",
+      "question": "JavaScript에서 정규표현식 객체의 lastIndex 프로퍼티가 동작하는 원리는 무엇인가요?",
+      "normalized_question": "javascript에서정규표현식객체의lastindex프로퍼티가동작하는원리는무엇인가요",
+      "category": "JavaScript",
+      "track": "Frontend",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-25.md"
     }
   ]
 }
