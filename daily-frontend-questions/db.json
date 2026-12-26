@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T05:45:47+00:00",
+  "updated_at": "2026-12-26T05:42:15+00:00",
   "items": [
     {
       "date": "seed",
@@ -3115,6 +3115,15 @@
       "track": "Frontend",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-25.md"
+    },
+    {
+      "date": "2026-12-26",
+      "question": "HTTP/2 헤더 압축을 위한 HPACK에서 정적 테이블과 동적 테이블의 역할은 무엇인가요?",
+      "normalized_question": "http2헤더압축을위한hpack에서정적테이블과동적테이블의역할은무엇인가요",
+      "category": "HTTP",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-26.md"
     }
   ]
 }
