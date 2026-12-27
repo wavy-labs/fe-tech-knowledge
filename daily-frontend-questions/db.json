@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T05:42:15+00:00",
+  "updated_at": "2026-12-27T05:32:48+00:00",
   "items": [
     {
       "date": "seed",
@@ -3124,6 +3124,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-26.md"
+    },
+    {
+      "date": "2026-12-27",
+      "question": "React에서 useOptimistic 훅이 낙관적 업데이트를 처리하는 원리는 무엇인가요?",
+      "normalized_question": "react에서useoptimistic훅이낙관적업데이트를처리하는원리는무엇인가요",
+      "category": "React",
+      "track": "Frontend",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-27.md"
     }
   ]
 }
