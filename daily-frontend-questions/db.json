@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T05:32:48+00:00",
+  "updated_at": "2026-12-28T06:02:50+00:00",
   "items": [
     {
       "date": "seed",
@@ -3133,6 +3133,15 @@
       "track": "Frontend",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2026-12-27.md"
+    },
+    {
+      "date": "2026-12-28",
+      "question": "CSS에서 z-index가 적용되지 않는 복합적인 원인은 무엇인가요?",
+      "normalized_question": "css에서zindex가적용되지않는복합적인원인은무엇인가요",
+      "category": "CSS",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2026-12-28.md"
     }
   ]
 }
