@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T06:31:50+00:00",
+  "updated_at": "2027-01-02T05:56:22+00:00",
   "items": [
     {
       "date": "seed",
@@ -3178,6 +3178,15 @@
       "track": "CS",
       "source_mode": "ai",
       "markdown_file": "daily-frontend-questions/2027-01-01.md"
+    },
+    {
+      "date": "2027-01-02",
+      "question": "JavaScript에서 디자인 패턴 중 전략 패턴을 구현하는 방법은 무엇인가요?",
+      "normalized_question": "javascript에서디자인패턴중전략패턴을구현하는방법은무엇인가요",
+      "category": "Design Pattern",
+      "track": "CS",
+      "source_mode": "ai",
+      "markdown_file": "daily-frontend-questions/2027-01-02.md"
     }
   ]
 }
